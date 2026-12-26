@@ -2,11 +2,19 @@
   "schema": 1,
   "name": "FYX Explorer",
   "description": "Catálogo oficial de aplicativos do FYX Explorer, gerenciado por agentes através do GitHub.",
-  "updatedAt": "2026-12-26T17:29:01Z",
+  "updatedAt": "2026-12-26T17:33:10Z",
   "apps": [],
   "supporters": [
     {
       "position": 1,
+      "discordId": "841433349516296242",
+      "value": "R$ 100",
+      "name": "Sixmvp",
+      "username": "7sixmvp",
+      "avatar": "https://cdn.discordapp.com/avatars/841433349516296242/567402299452a042d31db46c8ac219cb.png?size=128"
+    },
+    {
+      "position": 2,
       "discordId": "493564842926407711",
       "value": "R$ 20,00",
       "name": "'Di4s",
