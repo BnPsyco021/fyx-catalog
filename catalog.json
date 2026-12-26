@@ -2,46 +2,6 @@
   "schema": 1,
   "name": "FYX Explorer",
   "description": "Catálogo oficial de aplicativos do FYX Explorer, gerenciado por agentes através do GitHub.",
-  "updatedAt": "2026-12-26T10:50:34Z",
-  "apps": [
-    {
-      "id": "vsdas",
-      "name": "vsdas",
-      "version": "3.4",
-      "publisher": "dsad",
-      "description": "dsa",
-      "category": "Produtividade",
-      "tags": [],
-      "featured": false,
-      "active": true,
-      "icon": "",
-      "imageUrl": "https://imgur.com/0XE9s4F.png",
-      "color": "#EC4899",
-      "sizeBytes": 0,
-      "downloads": 0,
-      "downloadUrl": "https://media.discordapp.adsddsasdnet/attachments/1585865409339457688/1586215809167134861/citrus_1796485669926_0.jpg?ex=6b307e17&is=6b2f2c97&hm=c4894d095e9bb21892692def23657125944fe93b739cf9636939179ca0f643e0&format=webp&width=594&height=1024",
-      "fileName": "citrus_1796485669926_0.jpg",
-      "sha256": "",
-      "publishedAt": "2026-12-26T07:13:58Z",
-      "updatedAt": "2026-12-26T10:50:34Z",
-      "versions": [
-        {
-          "version": "3.4",
-          "downloadUrl": "https://media.discordapp.adsddsasdnet/attachments/1585865409339457688/1586215809167134861/citrus_1796485669926_0.jpg?ex=6b307e17&is=6b2f2c97&hm=c4894d095e9bb21892692def23657125944fe93b739cf9636939179ca0f643e0&format=webp&width=594&height=1024",
-          "fileName": "citrus_1796485669926_0.jpg",
-          "sizeBytes": 0,
-          "sha256": "",
-          "publishedAt": "2026-12-26T10:50:02Z"
-        },
-        {
-          "version": "2.0",
-          "downloadUrl": "https://media.discordapp.adsddsasdnet/attachments/1585865409339457688/1586215809167134861/citrus_1796485669926_0.jpg?ex=6b307e17&is=6b2f2c97&hm=c4894d095e9bb21892692def23657125944fe93b739cf9636939179ca0f643e0&format=webp&width=594&height=1024",
-          "fileName": "citrus_1796485669926_0.jpg",
-          "sizeBytes": 0,
-          "sha256": "",
-          "publishedAt": "2026-12-26T07:13:58Z"
-        }
-      ]
-    }
-  ]
+  "updatedAt": "2026-12-26T10:52:42Z",
+  "apps": []
 }
