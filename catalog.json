@@ -2,35 +2,55 @@
   "schema": 1,
   "name": "FYX Explorer",
   "description": "Catálogo oficial de aplicativos do FYX Explorer, gerenciado por agentes através do GitHub.",
-  "updatedAt": "2026-12-26T03:31:41Z",
+  "updatedAt": "2026-12-26T03:40:22Z",
   "apps": [
     {
       "id": "bcuninstaller",
-      "name": "BC Uninstaller",
-      "version": "6.3",
-      "publisher": "Klocman",
-      "description": "Desinstalação em massa de programas com interface simples.",
-      "details": "Bulk Crap Uninstaller detecta e remove vários aplicativos de uma vez, inclusive entradas esquecidas no registro, com modo silencioso e limpeza de sobras.",
-      "category": "Sistema",
+      "name": "dsad",
+      "version": "123",
+      "publisher": "sadas",
+      "description": "3213",
+      "category": "Produtividade",
+      "tags": [
+        "321321"
+      ],
+      "featured": false,
+      "community": false,
+      "active": true,
+      "icon": "321",
+      "color": "#FF0000",
+      "sizeBytes": 0,
+      "downloads": 0,
+      "downloadUrl": "https://github.com/Klocman/Bulk-Crap-Uninstaller/releases/download/v6.3/BCUninstaller_6.3.0_setup.exe",
+      "fileName": "321",
+      "sha256": "",
+      "publishedAt": "2026-12-26T03:40:22Z",
+      "updatedAt": "2026-12-26T03:40:22Z"
+    },
+    {
+      "id": "adsasdsa",
+      "name": "dsasd",
+      "version": "dsa",
+      "publisher": "dasdasd",
+      "description": "dasd",
+      "category": "Personalização",
       "tags": [
         "Desinstalar",
         "Limpeza",
         "Sistema"
       ],
       "featured": false,
-      "community": true,
+      "community": false,
       "active": true,
       "icon": "BC",
-      "iconAsset": "bcuninstaller",
-      "color": "#F97316",
-      "sizeBytes": 9430340,
-      "downloads": 436000,
+      "color": "#FF0000",
+      "sizeBytes": 128974848,
+      "downloads": 0,
       "downloadUrl": "https://github.com/Klocman/Bulk-Crap-Uninstaller/releases/download/v6.3/BCUninstaller_6.3.0_setup.exe",
       "fileName": "BCUninstaller_6.3.0_setup.exe",
       "sha256": "",
-      "homepage": "https://github.com/Klocman/Bulk-Crap-Uninstaller",
-      "publishedAt": "2026-09-07T23:12:13Z",
-      "updatedAt": "2026-09-07T23:12:13Z"
+      "publishedAt": "2026-12-26T03:38:12Z",
+      "updatedAt": "2026-12-26T03:38:33Z"
     }
   ]
 }
