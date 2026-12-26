@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "FYX Explorer",
   "description": "Catálogo oficial de aplicativos do FYX Explorer, gerenciado por agentes através do GitHub.",
-  "updatedAt": "2026-12-26T07:13:58Z",
+  "updatedAt": "2026-12-26T07:14:27Z",
   "apps": [
     {
       "id": "vsdas",
@@ -15,7 +15,7 @@
       "featured": false,
       "active": true,
       "icon": "",
-      "imageUrl": "https://media.discordapp.net/attachments/1585865409339457688/1586215809167134861/citrus_1796485669926_0.jpg?ex=6b307e17&is=6b2f2c97&hm=c4894d095e9bb21892692def23657125944fe93b739cf9636939179ca0f643e0&format=webp&width=594&height=1024",
+      "imageUrl": "https://imgur.com/0XE9s4F.png",
       "color": "#EC4899",
       "sizeBytes": 0,
       "downloads": 0,
@@ -23,7 +23,7 @@
       "fileName": "citrus_1796485669926_0.jpg",
       "sha256": "",
       "publishedAt": "2026-12-26T07:13:58Z",
-      "updatedAt": "2026-12-26T07:13:58Z"
+      "updatedAt": "2026-12-26T07:14:27Z"
     }
   ]
 }
