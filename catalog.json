@@ -2,8 +2,30 @@
   "schema": 1,
   "name": "FYX Explorer",
   "description": "Catálogo oficial de aplicativos do FYX Explorer, gerenciado por agentes através do GitHub.",
-  "updatedAt": "2026-12-26T17:33:10Z",
-  "apps": [],
+  "updatedAt": "2026-12-28T05:33:53Z",
+  "apps": [
+    {
+      "id": "nyx-disk",
+      "name": "Nyx Disk",
+      "version": "1.0",
+      "publisher": "NYX",
+      "description": "DSADASDAS",
+      "category": "Produtividade",
+      "tags": [],
+      "featured": false,
+      "active": true,
+      "icon": "",
+      "imageUrl": "https://imgur.com/BhicSSn.png",
+      "color": "#22C55E",
+      "sizeBytes": 0,
+      "downloads": 0,
+      "downloadUrl": "https://crystal.lat/watch/priv-OamorQEusentiaPorEla-255429",
+      "fileName": "Nyx Disk.exe",
+      "sha256": "",
+      "publishedAt": "2026-12-28T05:33:22Z",
+      "updatedAt": "2026-12-28T05:33:53Z"
+    }
+  ],
   "supporters": [
     {
       "position": 1,
